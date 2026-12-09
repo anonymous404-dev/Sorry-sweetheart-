@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="1000" viewBox="0 0 720 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Scrapbook notepad paper</title>
+  <desc id="desc">A warm cream notepad sheet with subtle ruled lines, a soft paper edge, and binder holes. Replace this SVG with another notepad design whenever you like.</desc>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffaf1"/>
+      <stop offset="1" stop-color="#fff2df"/>
+    </linearGradient>
+    <filter id="shadow" x="-15%" y="-10%" width="130%" height="125%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="12"/>
+      <feOffset dy="8"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.16"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="rules" width="720" height="42" patternUnits="userSpaceOnUse">
+      <path d="M0 41.5H720" fill="none" stroke="#d9bfc0" stroke-width="1.25" opacity=".48"/>
+    </pattern>
+  </defs>
+  <path filter="url(#shadow)" d="M42 24 Q55 16 70 23 Q85 17 100 23 Q115 17 130 23 H650 Q672 23 672 46 V954 Q672 976 650 976 H70 Q48 976 48 954 V46 Q48 29 42 24Z" fill="url(#paper)" stroke="#ead8c8" stroke-width="3"/>
+  <path d="M105 72V930" stroke="#e5aeb9" stroke-width="2" opacity=".65"/>
+  <rect x="106" y="82" width="530" height="840" fill="url(#rules)"/>
+  <g fill="#e8d5c8" stroke="#d9c4b8" stroke-width="2">
+    <circle cx="77" cy="160" r="13"/><circle cx="77" cy="330" r="13"/><circle cx="77" cy="500" r="13"/><circle cx="77" cy="670" r="13"/><circle cx="77" cy="840" r="13"/>
+  </g>
+  <path d="M122 91H620" stroke="#fff" stroke-width="3" opacity=".55"/>
+  <path d="M628 52q16 0 16 16v860" fill="none" stroke="#f0dfce" stroke-width="2" opacity=".7"/>
+</svg>
