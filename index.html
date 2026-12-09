@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7e8df">
+  <meta name="description" content="A little handmade apology, just for you.">
+  <title>A little something for you ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="paper-grain"></div>
+  <div class="corner-doodle doodle-one">♡</div><div class="corner-doodle doodle-two">✿</div>
+  <div class="bow bow-left">🎀</div><div class="bow bow-right">🎀</div>
+  <div id="floating-hearts" aria-hidden="true"></div>
+
+  <main class="app-shell">
+    <div class="top-tape" aria-hidden="true"></div>
+    <div class="tiny-flower flower-a">✿</div><div class="tiny-flower flower-b">✿</div>
+    <div class="screen" id="screen-welcome">
+      <p class="eyebrow">a little note, just for you</p>
+      <h1>૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა 𝐼 𝑀𝐴𝐷𝐸 𝑌𝑂𝑈 𝑆𝑂𝑀𝐸𝑇𝐻𝐼𝑁𝐺 𝐵𝐴𝐵𝐸𝐸 💋<span class="pink">...</span></h1>
+      <p class="hint">𝗦𝗖𝗥𝗔𝗧𝗖𝗛 𝗧𝗛𝗜𝗦 𝗖𝗔𝗥𝗗 𝗪𝗜𝗧𝗛 𝗬𝗢𝗨𝗥 𝗙𝗜𝗡𝗚𝗘𝗥 💐 ♡</p>
+      <div class="scratch-wrap">
+        <div class="scratch-under" id="scratch-under">
+          <span class="script reveal-message" id="scratch-message">𝓘 𝓐𝓜 𝓢𝓞𝓡𝓡𝓨 𝓜𝓨 𝓛𝓞𝓥𝓔 😭 𝓛𝓞𝓥𝓔 𝓨𝓞𝓤 𝓢𝓞 𝓜𝓤𝓥𝓗.......! ♥</span>
+        </div>
+        <canvas id="scratch-canvas" aria-label="Scratch this card to reveal the message"></canvas>
+      </div>
+      <button class="text-button" id="reveal-btn">Reveal it for me</button>
+      <button class="primary-btn" id="continue-btn" hidden>𝓒𝓞𝓝𝓣𝓘𝓝𝓤𝓔 ♡</button>
+    </div>
+
+    <div class="screen hidden" id="screen-things">
+      <p class="eyebrow">𝗔 𝗙𝗘𝗪 𝗟𝗜𝗧𝗧𝗟𝗘 𝗥𝗘𝗠𝗜𝗡𝗗𝗘𝗥 𝟰 𝗨🫠</p>
+      <h1> 𝕀 𝕎𝔸ℕ𝕋 𝕋𝕆 𝕋𝔼𝕃𝕃 𝕐𝕆𝕌 𝕊𝕆𝕄𝔼𝕋ℍ𝕀ℕ𝔾 🙂<span class="pink">...</span></h1>
+      <p class="hint">Tap each one ♡</p>
+      <div class="message-stack">
+        <button class="message-pill peach" data-message="𝑰’𝒎 𝒔𝒐𝒓𝒓𝒚 𝒇𝒐𝒓 𝒕𝒉𝒆 𝒘𝒐𝒓𝒅𝒔 𝒕𝒉𝒂𝒕 𝒉𝒖𝒓𝒕 𝒚𝒐𝒖… 𝑰’𝒍𝒍 𝒏𝒆𝒗𝒆𝒓 𝒅𝒐 𝒕𝒉𝒂𝒕 𝒂𝒈𝒂𝒊𝒏, 𝑰 𝒑𝒓𝒐𝒎𝒊𝒔𝒆, 𝒎𝒖𝒕𝒉 𝒎𝒂𝒏𝒊𝒊𝒊𝒊 😭💋 𝒏𝒋𝒂𝒏 𝒐𝒓𝒖 𝒖𝒎𝒎𝒂 𝒕𝒉𝒂𝒓𝒂𝒕𝒕𝒆𝒆𝒚, 𝒆𝒏𝒕𝒆 𝒔𝒉𝒖𝒕𝒕𝒐𝒐𝒏 🫠❤️">♥</button>
+        <button class="message-pill pink-pill" data-message="Sorry sorry sorry............Sorry sorry sorry............!😭🫶">♥</button>
+        <button class="message-pill lilac" data-message="𝑬𝒏𝒏𝒐𝒅 𝒎𝒊𝒏𝒅𝒖𝒗𝒐𝒐𝒐 𝒔𝒉𝒖𝒕𝒐𝒐𝒐 🥺💗🫶">♥</button>
+      </div>
+      <p class="tap-result" id="tap-result" aria-live="polite">ℂ𝕃𝕀ℂ𝕂 𝕋𝕆 𝕆ℙ𝔼ℕ 𝕄𝕐 ℍ𝔼𝔸ℝ𝕋 💖🥺</p>
+      <button class="primary-btn" id="things-next">Continue ♡</button>
+    </div>
+
+    <div class="screen hidden" id="screen-heart">
+      <p class="eyebrow script">From my heart...</p>
+      <div class="character-card lavender">
+        <img src="assets/stickers/sad-bunny.gif" alt="A little sad bunny holding a heart" class="character">
+      </div>
+      <p class="script promise" id="promise-one">𝗜 𝗪�𝗟𝗟 𝗡𝗘𝗩𝗘𝗥 𝗗𝗢 𝗧𝗛𝗔𝗧 𝗔𝗚𝗔𝗜𝗡 𝗣𝗥𝗢𝗠𝗜𝗦𝗘 🥺🌷</p>
+      <h2>Can you forgive me?</h2>
+      <button class="primary-btn forgive-btn" id="forgive-one">Forgive ♥</button>
+      <button class="text-button small" id="not-yet-one">Not yet 🥺</button>
+      <p class="gentle-note" id="gentle-one" aria-live="polite"></p>
+    </div>
+
+    <div class="screen hidden" id="screen-promise">
+      <p class="eyebrow script">One little promise...</p>
+      <div class="character-card lavender">
+        <img src="assets/stickers/bunny-heart.gif" alt="A cute bunny holding a heart" class="character">
+      </div>
+      <p class="script promise" id="promise-two">I'll bring your favourite chocolates.</p>
+      <button class="primary-btn forgive-btn big" id="forgive-two">Forgive ♥</button>
+      <button class="text-button small" id="not-yet-two">Not yet 🥺</button>
+      <p class="gentle-note" id="gentle-two" aria-live="polite"></p>
+    </div>
+
+    <div class="screen hidden" id="screen-letter">
+      <p class="eyebrow">thank you for hearing me</p>
+      <h1 class="letter-heading">Thank you for forgiving me<span class="pink"> ♥</span></h1>
+      <div class="letter-paper">
+        <div class="paper-clip"></div>
+        <div class="letter-flower">✿</div>
+        <p class="script letter-greeting" id="letter-greeting">Hey Cutiepie,</p>
+        <p id="letter-body">I'm truly sorry. I know I hurt you, and I've felt bad about it ever since.<br><br>You mean the world to me. I never wanted to make you feel this way.<br><br>Thank you for hearing me out. I promise to keep learning, communicating better and showing you how much you matter to me.</p>
+        <p class="script letter-signoff" id="letter-signoff">With love ♥</p>
+        <img id="memory-photo" class="memory-photo hidden" alt="A favourite memory">
+      </div>
+      <button class="primary-btn replay-btn" id="replay-btn">Replay ♡</button>
+    </div>
+
+    <footer class="app-footer"><span>made with a little love</span><span>♡</span></footer>
+  </main>
+
+  <button class="secret-trigger" id="secret-trigger" aria-label="Open private customization">✦</button>
+
+  <section class="editor-overlay hidden" id="editor" aria-label="Private customization">
+    <div class="editor-panel">
+      <button class="close-editor" id="close-editor" aria-label="Close">×</button>
+      <p class="eyebrow">for the person making this</p>
+      <h2>Little details ♡</h2>
+      <p class="editor-help">This page is private to this browser. Your edits are saved on this device.</p>
+      <label>Your person's name<input id="recipient-input" type="text" placeholder="Cutiepie"></label>
+      <label>Your name<input id="sender-input" type="text" placeholder="Your name"></label>
+      <label>First hidden message<input id="scratch-input" type="text" placeholder="I'm sorry, my love ♥"></label>
+      <label>Promise on the first bunny screen<input id="promise1-input" type="text" placeholder="𝗦𝗢𝗥𝗥𝗬𝗬 𝗜 𝗪𝗜𝗟𝗟 𝗡𝗘𝗩𝗘𝗥 𝗗𝗢 𝗧𝗛𝗔𝗧 𝗔𝗚𝗔𝗜𝗡 𝗣𝗥𝗢𝗠𝗜𝗦𝗘 🥺💐✨"></label>
+      <label>Promise on the second bunny screen<input id="promise2-input" type="text" placeholder="𝕀 𝕎𝕀𝕃𝕃 𝔹𝕌𝕐 𝕐𝕆𝕌 𝕐𝕆𝕌 𝔽𝔸𝕍𝕆ℝ𝕀𝕋𝔼 ℂℍ𝕆ℂ𝕃𝔸𝕋𝔼𝔼 ☺️💐"></label>
+      <label>Final letter<textarea id="letter-input" rows="6" placeholder="Write your own apology..."></textarea></label>
+      <label>Optional photo memory<input id="photo-input" type="file" accept="image/*"></label>
+      <div class="photo-preview-wrap"><img id="photo-preview" class="hidden" alt="Photo preview"></div>
+      <div class="editor-actions"><button class="primary-btn" id="save-settings">Save my changes ♡</button><button class="text-button" id="reset-settings">Reset to original</button></div>
+      <p class="save-status" id="save-status" aria-live="polite"></p>
+      <p class="tiny-privacy">Tip: open this editor with the ✦ button, or add <code>?edit=1</code> to the website address.</p>
+    </div>
+  </section>
+  <script src="script.js"></script>
+</body>
+</html>
